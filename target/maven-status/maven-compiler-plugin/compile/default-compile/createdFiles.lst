@@ -1,0 +1,5 @@
+com\mycompany\smartfarmingassistant\Main.class
+com\mycompany\smartfarmingassistant\CropService.class
+com\mycompany\smartfarmingassistant\Crop.class
+com\mycompany\smartfarmingassistant\HybridCropService.class
+com\mycompany\smartfarmingassistant\CropDatabase.class
